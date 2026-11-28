@@ -3,6 +3,7 @@ import {
     passesBenchmark, levelThumbnail, levelSlug,
     decorationPercent, verificationPercent, verificationBarStyle, verificationLabel, levelStatus,
     bestRecord, bestRun, recordLink, hasVerifier, verifierLine, levelRanks,
+    NUMBERED_RANKS,
 } from '../../util.js';
 import { mobileStore, applyFilters } from './mobileStore.js';
 
@@ -45,7 +46,7 @@ export default {
                 <div v-for="([level, err], i) in displayList" :key="i" class="mob-level-row" v-show="!level?.isHidden">
                     <button class="m2-row" :class="{ 'is-on': selected === i, 'is-error': !level }" @click="selected = selected === i ? -1 : i">
                         <span class="mob-rank m2-row__rank" :style="mobileStore.showColors ? getLevelNameStyle(level, selected === i) : {}">
-                            <span v-if="rankOf(level, i) <= 500">#{{ rankOf(level, i) }}</span>
+                            <span v-if="rankOf(level, i) <= NUMBERED_RANKS">#{{ rankOf(level, i) }}</span>
                             <span v-else>{{ pageType === 'all' ? 'Londenberg' : pageType === 'main' ? 'Leg' : 'Legacy' }}</span>
                         </span>
                         <img v-if="mobileStore.showThumbnails && level" class="m2-row__thumb" :src="levelThumbnail(level)" alt="" loading="lazy" />
@@ -144,6 +145,7 @@ export default {
         </div>
     `,
     data: () => ({
+        NUMBERED_RANKS,
         store,
         mobileStore,
         selected: -1,

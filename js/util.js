@@ -167,6 +167,11 @@ export function assignBenchmarkRanks(list, benchmarkMode) {
     }
 }
 
+// Past this placement the lists stop printing a number and show "Londenberg"
+// (mobile Main/Future: "Leg" / "Legacy") instead. One constant, read by every
+// list, so the border moves in one place.
+export const NUMBERED_RANKS = 1000;
+
 // The number to print next to a level: its benchmark placement when benchmark mode
 // is on, otherwise its position in the full list.
 export function displayRank(level, index, benchmarkMode) {

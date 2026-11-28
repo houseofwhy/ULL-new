@@ -1,5 +1,5 @@
 import { store } from "../main.js";
-import { passesBenchmark, assignBenchmarkRanks, displayRank, levelThumbnail } from '../util.js';
+import { passesBenchmark, assignBenchmarkRanks, displayRank, NUMBERED_RANKS, levelThumbnail } from '../util.js';
 import { score } from "../score.js";
 import { fetchEditors, fetchList, fetchPending } from "../content.js";
 
@@ -44,7 +44,7 @@ export default {
                 <tr v-for="([level, err], i) in list" :class="{ 'level-hidden': level?.isHidden }">
                     <td class="rank">
                         <span :class="{ 'rank-verified': level?.isVerified }">
-                            <p v-if="displayRank(level, i, store.benchmarkMode) <= 500" class="type-label-lg" :style="store.levelColoring ? getLevelNameStyle(level, selected == i) : {fontWeight: level?.isVerified ? 'bold' : 'normal', color: level?.isVerified ? (selected == i ? (!store.dark ? '#ffffff' : '#000000') : (!store.dark ? '#bbbbbb' : '#bbbbbb')) : ''}">#{{ displayRank(level, i, store.benchmarkMode) }}</p>
+                            <p v-if="displayRank(level, i, store.benchmarkMode) <= NUMBERED_RANKS" class="type-label-lg" :style="store.levelColoring ? getLevelNameStyle(level, selected == i) : {fontWeight: level?.isVerified ? 'bold' : 'normal', color: level?.isVerified ? (selected == i ? (!store.dark ? '#ffffff' : '#000000') : (!store.dark ? '#bbbbbb' : '#bbbbbb')) : ''}">#{{ displayRank(level, i, store.benchmarkMode) }}</p>
                             <p v-else class="type-label-lg" :style="store.levelColoring ? getLevelNameStyle(level, selected == i) : {fontWeight: level?.isVerified ? 'bold' : 'normal', color: level?.isVerified ? (selected == i ? (!store.dark ? '#ffffff' : '#000000') : (!store.dark ? '#bbbbbb' : '#bbbbbb')) : ''}">Londenberg</p>
                         </span>
                     </td>
@@ -130,6 +130,7 @@ export default {
     </main>
     `,
     data: () => ({
+        NUMBERED_RANKS,
         list: [],
         editors: [],
         pending: [],
