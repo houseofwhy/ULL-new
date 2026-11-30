@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T02:03:10.176Z",
+  "fetchedAt": "2026-11-30T11:55:33.103Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -8814,11 +8814,11 @@
         "NineDice"
       ],
       "verifier": "Doggie",
-      "verification": "",
+      "verification": "https://youtu.be/TBU67_14R9w?t=3432",
       "showcase": "https://youtu.be/OzCGe5a5DTY",
       "thumbnail": null,
       "frameCounter": null,
-      "id": "private",
+      "id": "153273269",
       "rating": 1,
       "length": 39,
       "percentToQualify": 1,
@@ -8827,25 +8827,26 @@
       "tags": [
         "Verifying",
         "Medium",
-        "Finished"
+        "Finished",
+        "Unrated"
       ],
       "records": [
         {
-          "user": "KYWY",
-          "link": "https://www.youtube.com/watch?v=653-Er6VWcw",
-          "percent": 74,
-          "hz": 0
+          "user": "Doggie",
+          "link": "https://youtu.be/TBU67_14R9w?t=3432",
+          "percent": 0,
+          "hz": 100
         }
       ],
       "run": [
         {
-          "user": "Doggie",
-          "link": "https://www.youtube.com/live/KzBYsaWlGtk?si=Spl26s62CYty970Q&t=9940",
-          "percent": "4-77",
+          "user": "none",
+          "link": "",
+          "percent": "0",
           "hz": 0
         }
       ],
-      "isVerified": false,
+      "isVerified": true,
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
