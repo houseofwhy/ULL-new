@@ -558,6 +558,12 @@
       "path": "blue machine",
       "name": "Blue Machine",
       "rank": 134
+    },
+    {
+      "date": "2026-12-01",
+      "path": "bad apple",
+      "name": "Bad Apple",
+      "rank": 227
     }
   ]
 }
