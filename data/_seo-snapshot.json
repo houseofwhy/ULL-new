@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T17:37:40.812Z",
+  "fetchedAt": "2026-12-03T19:43:38.575Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -26080,14 +26080,6 @@
       "name": "Floral Frenzy",
       "placement": "75",
       "link": "https://www.youtube.com/watch?v=8OuAqgeqgS4",
-      "sort_order": null,
-      "indefinite": 0
-    },
-    {
-      "id": 424,
-      "name": "AMBUSHAL",
-      "placement": "20",
-      "link": "https://youtu.be/vXLIXI6MYSA",
       "sort_order": null,
       "indefinite": 0
     }

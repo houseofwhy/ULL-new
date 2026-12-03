@@ -570,6 +570,12 @@
       "path": "ex vacuo",
       "name": "Ex Vacuo",
       "rank": 125
+    },
+    {
+      "date": "2026-12-03",
+      "path": "tsunami",
+      "name": "Tsunami",
+      "rank": 36
     }
   ]
 }
