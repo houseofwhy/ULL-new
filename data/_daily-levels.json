@@ -576,6 +576,12 @@
       "path": "tsunami",
       "name": "Tsunami",
       "rank": 36
+    },
+    {
+      "date": "2026-12-04",
+      "path": "master spark",
+      "name": "Master Spark",
+      "rank": 374
     }
   ]
 }

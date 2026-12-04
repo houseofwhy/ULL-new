@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T19:43:38.575Z",
+  "fetchedAt": "2026-12-04T10:22:14.318Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -1357,7 +1357,7 @@
       "verifier": "unknown",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=1e92j8ZgIHE",
-      "thumbnail": "https://i.imgur.com/5fkhjKG.jpeg",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
@@ -1693,7 +1693,7 @@
       "verifier": "Taiago",
       "verification": "",
       "showcase": "https://youtu.be/IKQwBwYEoqE?si=F4iy_gloiGTYHDwH",
-      "thumbnail": "https://i.ytimg.com/vi/Njt-NIhXlSk/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDI_UgecybprKKJK1zCoWzX0qqAtA",
+      "thumbnail": "https://preview.redd.it/is-sweeping-demon-ii-harder-than-grief-v0-q0fccby0euth1.jpeg?width=640&crop=smart&auto=webp&s=3b57d57dc6f32d4445ddf00560e0dfc797f56a7b",
       "frameCounter": "https://youtu.be/j7n_RmkxkME?si=FkI95-feO5ud8Hl9",
       "id": "Private",
       "rating": 1,
@@ -1822,7 +1822,7 @@
       "verifier": "unknown",
       "verification": "",
       "showcase": "https://youtu.be/mj1RAVc9QL4?si=A4LrrdEm7wOppWfv",
-      "thumbnail": "https://i.ytimg.com/vi/7pFNl1vhboQ/hqdefault.jpg?sqp=-oaymwEnCOADEI4CSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDtqj0djjsX7q4SukRybgJ0MBD49A",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
@@ -2557,7 +2557,7 @@
       "verifier": "Hover",
       "verification": "",
       "showcase": "https://youtu.be/yJCMeyWPmoA",
-      "thumbnail": null,
+      "thumbnail": "https://i.ytimg.com/vi/01eM2AWeMU4/maxresdefault.jpg",
       "frameCounter": "https://youtu.be/pyT2q9Zd0t4?si=xaJ4Uyd7PGQcSF7z",
       "id": "private",
       "rating": 1,
@@ -3707,7 +3707,7 @@
       "name": "Silent Jumper",
       "author": "ThePurgatory",
       "creators": [],
-      "verifier": "GreenZz",
+      "verifier": "Monodynamics",
       "verification": "",
       "showcase": "https://youtu.be/8FGSywo2X6Y?si=-G-HDwKsjl4Hw4Ok",
       "thumbnail": null,
@@ -4077,7 +4077,7 @@
       "verifier": "Vorten",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=O6Hb5-hD4AU",
-      "thumbnail": "https://i.ytimg.com/vi/-JKx1KL53r4/hqdefault.jpg?sqp=-oaymwEnCOADEI4CSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDg7zqkLnjJrmC03OwALAEf1YB-4Q",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
@@ -4903,7 +4903,7 @@
       "verifier": "mariner",
       "verification": "",
       "showcase": "https://youtu.be/Xf6jl9MsTzw",
-      "thumbnail": null,
+      "thumbnail": "https://i.imgur.com/sWrYwRf.jpeg",
       "frameCounter": "https://youtu.be/7QPHUsyVAa0?si=6PqBSlNaI7SHJyZ_",
       "id": "126977957",
       "rating": 1,
@@ -6862,10 +6862,10 @@
       "author": "Cinemat",
       "creators": [],
       "verifier": "BONN GD",
-      "verification": "https://youtu.be/yd7Fi5W6EtM?si=kWVV82zhnNJnJrS8",
+      "verification": "",
       "showcase": "https://youtu.be/LMsjqNrN17Q?si=EJLjklUugu20DSGi",
       "thumbnail": null,
-      "frameCounter": null,
+      "frameCounter": "https://youtu.be/yd7Fi5W6EtM?si=kWVV82zhnNJnJrS8",
       "id": "private",
       "rating": 1,
       "length": 75,
@@ -6911,7 +6911,7 @@
       "verifier": "BONN GD",
       "verification": "https://youtu.be/CBcQqmqWFo4?is=NR5TKqaQ1ch2bihk",
       "showcase": "https://youtu.be/VgbZTWyu4bI",
-      "thumbnail": "https://i.ytimg.com/vi/Xk3Rx8suLwM/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBU6Uo1DRRVn-vqZgb166QFsp12rw",
+      "thumbnail": null,
       "frameCounter": "https://youtu.be/b2U8K1WKbX8?si=xpcK-k1nlgvle0ty",
       "id": "142529115",
       "rating": 1,
@@ -6956,7 +6956,7 @@
       "verifier": "unknown",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=_PKoLv-BMIo",
-      "thumbnail": "",
+      "thumbnail": "https://www.youtube.com/watch?v=QW-6UkQvbZk&pp=ygUZc2lsZW50IGNpcmNsZXMgY2hlcnJ5dGVhbQ%3D%3D",
       "frameCounter": null,
       "id": "private",
       "rating": 1,
@@ -8026,7 +8026,7 @@
       "verifier": "Denni",
       "verification": "",
       "showcase": "https://youtu.be/ezK90juCpYo",
-      "thumbnail": null,
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqDibdPxdHx_flRWYwPqVb93iR5yPIHweVwy10LLKhBw&s=10",
       "frameCounter": "https://www.youtube.com/watch?v=biWlIVYfKXY&pp=ygUNY2hyb21lZG9sbCBnZA%3D%3D",
       "id": "private",
       "rating": 1,
@@ -8770,7 +8770,7 @@
       "verifier": "Whizkid05",
       "verification": "",
       "showcase": "https://youtu.be/VVmjIo7HDiI",
-      "thumbnail": null,
+      "thumbnail": "https://i.ytimg.com/vi/QbrkUUSW_H0/maxresdefault.jpg",
       "frameCounter": null,
       "id": "private",
       "rating": 1,
@@ -25597,8 +25597,8 @@
     },
     {
       "id": 334,
-      "name": "THE GUDHSJ38",
-      "placement": "75",
+      "name": "https://www.youtube.com/watch?v=iEWLIysUEpc",
+      "placement": "50",
       "link": "https://youtu.be/BaKclZk1FpE?si=v8VFdibji5tFOcgO",
       "sort_order": null,
       "indefinite": 0
@@ -26080,6 +26080,246 @@
       "name": "Floral Frenzy",
       "placement": "75",
       "link": "https://www.youtube.com/watch?v=8OuAqgeqgS4",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 425,
+      "name": "Starfall",
+      "placement": "1",
+      "link": "https://www.youtube.com/watch?v=2dOQiHdftiU",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 426,
+      "name": "Sharp Minor",
+      "placement": "30",
+      "link": "https://www.youtube.com/watch?v=s4FYL6O-Y2o",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 427,
+      "name": "mouse2",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=0lMiazPxd6s",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 428,
+      "name": "PAPARAZZI",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=aLg1QEvaRyU",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 429,
+      "name": "Alkatraz",
+      "placement": "10",
+      "link": "https://www.youtube.com/watch?v=fXf4kDNjZ4Q",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 430,
+      "name": "Supernovae",
+      "placement": "10",
+      "link": "https://www.youtube.com/watch?v=IJC89Ibsf0E",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 431,
+      "name": "BASS DOWN LOW",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=swMAR6nDNfs",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 432,
+      "name": "Empress",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=vOd7aoylWAk",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 433,
+      "name": "lovefallacy",
+      "placement": "30",
+      "link": "https://www.youtube.com/watch?v=FkQfTZhb51w",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 434,
+      "name": "CRASHOUT",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=a1862H5ypw0",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 435,
+      "name": "OMUKADE",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=5bQaBIE9SVo",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 436,
+      "name": "unloved",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=Wz75PA3q1-g",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 437,
+      "name": "TRANSCEND ETERNALLY",
+      "placement": "30",
+      "link": "https://www.youtube.com/watch?v=f3U9CbtVHts",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 439,
+      "name": "ISOTOPE",
+      "placement": "30",
+      "link": "https://www.youtube.com/watch?v=LWH0CTZSDIg",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 440,
+      "name": "TAVO AKYS",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=BE-_SZT70hA",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 441,
+      "name": "ZАПИSKA БОГУ",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=aQRpFUzEGpg",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 442,
+      "name": "ORANGE LIGHTNING",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=jg6g3mJQ3eU",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 443,
+      "name": "Paxertrill",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=Vee6nYnyCBA",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 444,
+      "name": "SKYCHASER FM",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=hr1jHjJc4Cs",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 445,
+      "name": "Kesareta",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=okJWg3Rz9qY",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 446,
+      "name": "Void Stella",
+      "placement": "10",
+      "link": "https://www.youtube.com/watch?v=mZ-0feHrHuo",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 447,
+      "name": "Twilight Spires",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=jJqDT_goR5A",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 448,
+      "name": "Flying Fortress",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=nOWgp4L9_Uo",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 449,
+      "name": "Mugen",
+      "placement": "20",
+      "link": "https://www.youtube.com/watch?v=hSfe1up4DqM",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 451,
+      "name": "ANCHAEE GAMERS",
+      "placement": "30",
+      "link": "https://www.youtube.com/watch?v=0jw8BPv512A",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 452,
+      "name": "Photo Realistik",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=DYGFi_jDy4s",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 453,
+      "name": "Vice Versa",
+      "placement": "10",
+      "link": "https://www.youtube.com/watch?v=6CPnr6dgc3E",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 454,
+      "name": "Noroxysm",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=W45Vu8U5fsY",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 455,
+      "name": "Fallen Angel",
+      "placement": "10",
+      "link": "https://www.youtube.com/watch?v=vLhzhLjr6_g",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 456,
+      "name": "135",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=ed59FzAbvwc",
       "sort_order": null,
       "indefinite": 0
     }
