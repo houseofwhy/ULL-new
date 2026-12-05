@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T10:56:29.478Z",
+  "fetchedAt": "2026-12-05T19:24:55.932Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -25764,14 +25764,6 @@
       "indefinite": 0
     },
     {
-      "id": 370,
-      "name": "Blood in the Water",
-      "placement": "30",
-      "link": "https://youtu.be/0kkfxPIL1NQ?si=SSSxTxzLOqElDhbC",
-      "sort_order": null,
-      "indefinite": 0
-    },
-    {
       "id": 372,
       "name": "Bad Times",
       "placement": "?",
@@ -26320,6 +26312,118 @@
       "name": "135",
       "placement": "?",
       "link": "https://www.youtube.com/watch?v=ed59FzAbvwc",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 457,
+      "name": "ANGELS OF MERCY",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=Bez0MJ1Jz5Q",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 458,
+      "name": "FrostVeil",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=xI1Zkn2gvVI",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 459,
+      "name": "Kaleidoscope",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=AbgvNrZ-L7g",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 460,
+      "name": "Primal Rage",
+      "placement": "1",
+      "link": "https://www.youtube.com/watch?v=dPVCd412peM",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 461,
+      "name": "ANIMA",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=HPMvfTfUtoU",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 462,
+      "name": "ANTIMATTER",
+      "placement": "10",
+      "link": "https://www.youtube.com/watch?v=ZEiUZ6ypjVk",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 463,
+      "name": "Delirium",
+      "placement": "10",
+      "link": "https://www.youtube.com/watch?v=FMGHmHSr-yc",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 464,
+      "name": "NOX LUX",
+      "placement": "20",
+      "link": "https://www.youtube.com/watch?v=BuOUXmDWXLA",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 465,
+      "name": "Pneumatic Tokyo",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=vl98IiWKwa0",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 466,
+      "name": "BREAKOUT",
+      "placement": "20",
+      "link": "https://www.youtube.com/watch?v=jJLFKPbkxOs",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 467,
+      "name": "Wanted Wasted",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=lNUpiVkmyok",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 468,
+      "name": "DISSOCIATION",
+      "placement": "20",
+      "link": "https://www.youtube.com/watch?v=OB65Fj7duRg",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 469,
+      "name": "Firestarter",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=2WE8skbjNEQ",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 470,
+      "name": "Adsiccesco",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=rOePqn82a9I",
       "sort_order": null,
       "indefinite": 0
     }
