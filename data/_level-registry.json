@@ -4249,6 +4249,14 @@
       "retiredAt": null,
       "redirectTo": null
     },
+    "zapiskabogu": {
+      "path": "zapiskabogu",
+      "name": "ZAПИSKA БОГУ",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "retiredAt": null,
+      "redirectTo": null
+    },
     "zorin": {
       "path": "zorin",
       "name": "zorin",
