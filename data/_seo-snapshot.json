@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T01:05:16.025Z",
+  "fetchedAt": "2026-12-06T08:58:47.767Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -26424,6 +26424,174 @@
       "name": "Adsiccesco",
       "placement": "?",
       "link": "https://www.youtube.com/watch?v=rOePqn82a9I",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 471,
+      "name": "Chromatic",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=vDIIUHjLSPg",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 472,
+      "name": "Aileron",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=rrmsXOVnmHo",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 473,
+      "name": "Missablossla",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=Kpo3iEiIIyI",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 474,
+      "name": "Quantum Circles",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=-L2TNBGTCEg",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 475,
+      "name": "INTERLOCK",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=fM1CPGbqKrg",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 476,
+      "name": "gamma doppler",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=YOZIe4IhkQU",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 477,
+      "name": "MEATGRINDER",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=r5JhvbReNFk",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 478,
+      "name": "Sevvend Clubstar",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=E1yxMq9EG9A",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 479,
+      "name": "Epiales",
+      "placement": "50",
+      "link": "https://www.youtube.com/watch?v=FELyPDf8DjU",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 480,
+      "name": "Darkest Desire",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=ujRlC-VeaV8",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 481,
+      "name": "Grok Processing",
+      "placement": "10",
+      "link": "https://www.youtube.com/watch?v=rpVUSBEhV1c",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 482,
+      "name": "Mortalis",
+      "placement": "10",
+      "link": "https://www.youtube.com/watch?v=baEQUAs2BOI",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 483,
+      "name": "PIXELATION",
+      "placement": "10",
+      "link": "https://www.youtube.com/watch?v=1joIziAnthE",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 484,
+      "name": "Dark Tides",
+      "placement": "20",
+      "link": "https://www.youtube.com/watch?v=BRgnkT69Oyo",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 485,
+      "name": "Subsidence",
+      "placement": "1",
+      "link": "https://www.youtube.com/watch?v=TyAbEOCgOD0",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 486,
+      "name": "FISHBONES",
+      "placement": "20",
+      "link": "https://www.youtube.com/watch?v=g_KyKbe-GxM",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 487,
+      "name": "Wallaby",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=_WgT6w81zSM",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 488,
+      "name": "Titled Flower Map",
+      "placement": "20",
+      "link": "https://www.youtube.com/watch?v=8MuT80Z7o8k",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 489,
+      "name": "Bromine",
+      "placement": "20",
+      "link": "https://www.youtube.com/watch?v=vRKNTMvR4A4",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 490,
+      "name": "Golden Brown",
+      "placement": "10",
+      "link": "https://www.youtube.com/watch?v=mYe5ukva064",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 491,
+      "name": "mourn.",
+      "placement": "30",
+      "link": "https://www.youtube.com/watch?v=T0R-v3Q7xqM",
       "sort_order": null,
       "indefinite": 0
     }
