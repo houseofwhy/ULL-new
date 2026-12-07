@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T00:25:02.911Z",
+  "fetchedAt": "2026-12-07T08:45:19.833Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -3034,7 +3034,7 @@
       "length": 67,
       "percentToQualify": 1,
       "percentFinished": 0,
-      "lastUpd": "29.11.2025",
+      "lastUpd": "22.11.2026",
       "tags": [
         "Layout",
         "Long",
@@ -25802,7 +25802,7 @@
     {
       "id": 365,
       "name": "LEZIBRUV",
-      "placement": "?",
+      "placement": "75",
       "link": "https://www.youtube.com/watch?v=oBBbPVmSE2U",
       "sort_order": null,
       "indefinite": 0
@@ -25962,7 +25962,7 @@
     {
       "id": 400,
       "name": "SKRTSKRTSKRTSKRT",
-      "placement": "20",
+      "placement": "30",
       "link": "https://www.youtube.com/watch?v=bmZv7-jsTLE",
       "sort_order": null,
       "indefinite": 0
@@ -26154,7 +26154,7 @@
     {
       "id": 427,
       "name": "mouse2",
-      "placement": "?",
+      "placement": "75",
       "link": "https://www.youtube.com/watch?v=0lMiazPxd6s",
       "sort_order": null,
       "indefinite": 0
@@ -26258,7 +26258,7 @@
     {
       "id": 441,
       "name": "ZАПИSKA БОГУ",
-      "placement": "?",
+      "placement": "20",
       "link": "https://www.youtube.com/watch?v=aQRpFUzEGpg",
       "sort_order": null,
       "indefinite": 0
@@ -26405,7 +26405,7 @@
       "placement": "1",
       "link": "https://www.youtube.com/watch?v=dPVCd412peM",
       "sort_order": null,
-      "indefinite": 0
+      "indefinite": 1
     },
     {
       "id": 461,
@@ -26546,7 +26546,7 @@
     {
       "id": 478,
       "name": "Sevvend Clubstar",
-      "placement": "?",
+      "placement": "20",
       "link": "https://www.youtube.com/watch?v=E1yxMq9EG9A",
       "sort_order": null,
       "indefinite": 0
@@ -26610,7 +26610,7 @@
     {
       "id": 486,
       "name": "FISHBONES",
-      "placement": "20",
+      "placement": "1",
       "link": "https://www.youtube.com/watch?v=g_KyKbe-GxM",
       "sort_order": null,
       "indefinite": 0
@@ -26676,6 +26676,22 @@
       "name": "Lucid Dream",
       "placement": "?",
       "link": "https://www.youtube.com/watch?v=mh7GF0rnQQU",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 495,
+      "name": "Tsuyosaareta",
+      "placement": "?",
+      "link": "https://www.youtube.com/watch?v=BFbVgxHTfzQ",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 496,
+      "name": "The Anoxysm of Wrath",
+      "placement": "75",
+      "link": "https://www.youtube.com/watch?v=WYMe56RjddA",
       "sort_order": null,
       "indefinite": 0
     }
