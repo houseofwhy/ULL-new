@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T18:00:57.591Z",
+  "fetchedAt": "2026-12-07T00:25:02.911Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -604,9 +604,10 @@
     },
     {
       "path": "azure flare_endlevel",
-      "name": "Azure Flare (VERTOP)",
-      "author": "EndLevel",
+      "name": "Azure Flare (ThePurgatory)",
+      "author": "ThePurgatory",
       "creators": [
+        "ThePurgatory",
         "EndLevel"
       ],
       "verifier": "VERTOP",
@@ -619,7 +620,7 @@
       "length": 68,
       "percentToQualify": 50,
       "percentFinished": 100,
-      "lastUpd": "25.11.2025",
+      "lastUpd": "05.12.2026",
       "tags": [
         "Long",
         "NC",
@@ -637,7 +638,7 @@
       "run": [
         {
           "user": "VERTOP",
-          "link": "",
+          "link": "https://youtu.be/5C4xbt-yIeQ",
           "percent": "44-100",
           "hz": 0
         }
@@ -786,14 +787,14 @@
       "verifier": "unknown",
       "verification": "",
       "showcase": "https://youtu.be/Pyx01wuyMhs?si=JKP8Qmq6VrfARk4d",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "112093362",
       "rating": 1,
       "length": 100,
       "percentToQualify": 1,
       "percentFinished": 40,
-      "lastUpd": "03.11.2025",
+      "lastUpd": "06.12.2026",
       "tags": [
         "Long",
         "Public"
@@ -837,7 +838,7 @@
       "length": 57,
       "percentToQualify": 1,
       "percentFinished": 100,
-      "lastUpd": "27.10.2025",
+      "lastUpd": "11.06.2026",
       "tags": [
         "Finished",
         "Medium",
@@ -882,10 +883,11 @@
       "length": 395,
       "percentToQualify": 1,
       "percentFinished": 0,
-      "lastUpd": "21.11.2025",
+      "lastUpd": "08.03.2026",
       "tags": [
         "XXXL+",
-        "Layout"
+        "Layout",
+        "XXL"
       ],
       "records": [
         {
@@ -1069,14 +1071,14 @@
       "verifier": "TBD",
       "verification": "",
       "showcase": "https://youtu.be/yqPr8mKRb0s",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
       "length": 222,
       "percentToQualify": 1,
       "percentFinished": 30,
-      "lastUpd": "27.11.2025",
+      "lastUpd": "31.05.2026",
       "tags": [
         "XXL",
         "Quality"
@@ -1157,8 +1159,8 @@
       "run": [
         {
           "user": "Zoink",
-          "link": "https://www.youtube.com/watch?v=8U0NPdsK8s4&t=5870s",
-          "percent": "37-100",
+          "link": "https://youtu.be/2xoxF3F9Eg8?t=9803",
+          "percent": "27-100",
           "hz": 240
         }
       ],
@@ -1463,7 +1465,7 @@
       "rating": 1,
       "length": 300,
       "percentToQualify": 1,
-      "percentFinished": 90,
+      "percentFinished": 75,
       "lastUpd": "07.11.2026",
       "tags": [
         "XXL",
@@ -2049,7 +2051,7 @@
       "rating": 1,
       "length": 74,
       "percentToQualify": 1,
-      "percentFinished": 0,
+      "percentFinished": 76,
       "lastUpd": "27.11.2026",
       "tags": [
         "Quality",
@@ -2638,9 +2640,9 @@
     {
       "path": "eternal night",
       "name": "Eternal Night",
-      "author": "Electro",
+      "author": "El3ctr0",
       "creators": [
-        "el3ctr0",
+        "El3ctr0",
         "swiborg"
       ],
       "verifier": "Swiborg",
@@ -2667,9 +2669,9 @@
       ],
       "run": [
         {
-          "user": "Mizukii",
-          "link": "https://youtu.be/cD3o9bOf_0w?si=2LEemy0fj5VpM5UX",
-          "percent": "38-100",
+          "user": "Al3xTT",
+          "link": "https://youtu.be/6IMZkNKNdPQ",
+          "percent": "35-95",
           "hz": 240
         }
       ],
@@ -2908,7 +2910,7 @@
       ],
       "records": [
         {
-          "user": "Tunnel of Serpent",
+          "user": "Serpentical",
           "link": "https://youtu.be/NtMZGXKdHxY?is=DacRU1LP3d20NopV",
           "percent": 60,
           "hz": 240
@@ -3893,7 +3895,7 @@
         "Akoru",
         "Hypoxic"
       ],
-      "verifier": "W3rty",
+      "verifier": "w3rty",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=MczAL-lRpMI",
       "thumbnail": null,
@@ -4122,7 +4124,7 @@
         "nxhtrise",
         "CerrunoGMD"
       ],
-      "verifier": "Playlino",
+      "verifier": "playlino",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=AfcA5oiGKtM",
       "thumbnail": null,
@@ -4139,7 +4141,7 @@
       ],
       "records": [
         {
-          "user": "Playlino",
+          "user": "playlino",
           "link": "",
           "percent": 44,
           "hz": 240
@@ -4147,7 +4149,7 @@
       ],
       "run": [
         {
-          "user": "Playlino",
+          "user": "playlino",
           "link": "https://youtu.be/VE1yCa_rVbk?si=G-fO6QY0eTGeCY8c",
           "percent": "53-100",
           "hz": 240
@@ -4372,7 +4374,7 @@
       ],
       "run": [
         {
-          "user": "Trusta",
+          "user": "TrusTa",
           "link": "https://youtu.be/rH3-VxO13os?si=Qbdun-7rlJDaxeqw",
           "percent": "9-23",
           "hz": 240
@@ -4503,7 +4505,7 @@
       ],
       "records": [
         {
-          "user": "Servax",
+          "user": "SerVax",
           "link": "https://youtu.be/olWPDI0M5A4?si=8pYWYJvHiymijoWJ",
           "percent": 73,
           "hz": 0
@@ -4952,7 +4954,7 @@
       "rating": 1,
       "length": 48,
       "percentToQualify": 1,
-      "percentFinished": 0,
+      "percentFinished": 5,
       "lastUpd": "22.05.2026",
       "tags": [
         "Medium",
@@ -5199,8 +5201,8 @@
       "records": [
         {
           "user": "Bacon",
-          "link": "https://youtu.be/AwHHvD5E7Tc?si=MG0l9S0IlbxNKEEZ",
-          "percent": 60,
+          "link": "https://youtu.be/HLqpEKUj5bQ?t=1h28m38s",
+          "percent": 61,
           "hz": 240
         }
       ],
@@ -5298,7 +5300,7 @@
       ],
       "records": [
         {
-          "user": "wity",
+          "user": "Wity",
           "link": "",
           "percent": 29,
           "hz": 240
@@ -5306,7 +5308,7 @@
       ],
       "run": [
         {
-          "user": "wity",
+          "user": "Wity",
           "link": "https://youtu.be/c9lULdirQhI?si=LiVLmP6aJXflacaE",
           "percent": "62-100",
           "hz": 240
@@ -6017,7 +6019,7 @@
       "length": 260,
       "percentToQualify": 1,
       "percentFinished": 25,
-      "lastUpd": "20.11.2025",
+      "lastUpd": "09.08.2026",
       "tags": [
         "XXL"
       ],
@@ -6933,8 +6935,8 @@
       "records": [
         {
           "user": "BONN GD",
-          "link": "https://youtu.be/UIqCxoEPlUU?si=9LxNfgjZsqIOaesu",
-          "percent": 37,
+          "link": "https://youtu.be/aBJftIeN-jU",
+          "percent": 44,
           "hz": 240
         }
       ],
@@ -8396,9 +8398,16 @@
       "name": "Haunted",
       "author": "LenaKitty",
       "creators": [
-        "LenaKitty"
+        "LenaKitty",
+        "RonbeSuel",
+        "jellyppg",
+        "Laranjoo",
+        "SkarnGD",
+        "blurrygd",
+        "Aquafloria",
+        "unami"
       ],
-      "verifier": "",
+      "verifier": "Monodynamics",
       "verification": "",
       "showcase": "https://youtu.be/iN-Kq5Oxui4",
       "thumbnail": null,
@@ -8724,7 +8733,7 @@
       "creators": [
         "cheapyyy"
       ],
-      "verifier": "Niroi",
+      "verifier": "niroi",
       "verification": "",
       "showcase": "https://youtu.be/NoiwMZrQsz0",
       "thumbnail": "https://www.youtube.com/watch?v=P2KvBI-PpQU&pp=ygUOd2F0ZXIgd29ybGQgZ2Q%3D",
@@ -8742,7 +8751,7 @@
       ],
       "records": [
         {
-          "user": "Niroi",
+          "user": "niroi",
           "link": "https://www.youtube.com/watch?v=bLp10dNnJdc",
           "percent": 56,
           "hz": 240
@@ -8750,7 +8759,7 @@
       ],
       "run": [
         {
-          "user": "Niroi",
+          "user": "niroi",
           "link": "https://youtu.be/brOnDDHF5EI?si=1Tox66fNxWi_XheS",
           "percent": "20-68",
           "hz": 240
@@ -8933,7 +8942,7 @@
       ],
       "records": [
         {
-          "user": "KazaGD",
+          "user": "Kaza",
           "link": "https://x.com/kaza_gd/status/2054770806513672265",
           "percent": 43,
           "hz": 0
@@ -8941,7 +8950,7 @@
       ],
       "run": [
         {
-          "user": "KazaGD",
+          "user": "Kaza",
           "link": "https://x.com/kaza_gd/status/2054770806513672265",
           "percent": "25-71",
           "hz": 0
@@ -9242,7 +9251,7 @@
     },
     {
       "path": "blood in the water",
-      "name": "Blood In The Water",
+      "name": "Blood in the Water",
       "author": "Skye",
       "creators": [],
       "verifier": "Open Verification",
@@ -9439,7 +9448,7 @@
     {
       "path": "flashbang",
       "name": "Flashbang",
-      "author": "LordVaderCraft",
+      "author": "LordVadercraft",
       "creators": [
         "teraaa",
         "PLoLek",
@@ -9493,7 +9502,7 @@
       ],
       "records": [
         {
-          "user": "LordVaderCraft",
+          "user": "LordVadercraft",
           "link": "https://www.youtube.com/watch?v=1WMbqAJiZ0c",
           "percent": 71,
           "hz": 240
@@ -9501,7 +9510,7 @@
       ],
       "run": [
         {
-          "user": "LordVaderCraft",
+          "user": "LordVadercraft",
           "link": "https://youtu.be/LVxd7ral5MY",
           "percent": "17-97",
           "hz": 240
@@ -10043,15 +10052,15 @@
       ],
       "verifier": "unknown",
       "verification": "",
-      "showcase": "https://youtu.be/69g3LAqt7xE?si=gwagFYHZvOlXfZVO",
-      "thumbnail": "",
+      "showcase": "https://www.youtube.com/watch?v=dnQ2kY2N_aw",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
       "length": 43,
       "percentToQualify": 1,
       "percentFinished": 90,
-      "lastUpd": "21.11.2025",
+      "lastUpd": "11.07.2026",
       "tags": [
         "Medium",
         "NONG"
@@ -11101,14 +11110,14 @@
       "verifier": "Frice",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=IXFS5Hut3sM",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
       "length": 0,
       "percentToQualify": 45,
       "percentFinished": 30,
-      "lastUpd": "25.11.2025",
+      "lastUpd": "14.10.2026",
       "tags": [
         "Long",
         "Remake"
@@ -11808,7 +11817,7 @@
       "tags": [],
       "records": [
         {
-          "user": "Guit Guit",
+          "user": "GuitGuit",
           "link": "https://www.youtube.com/watch?v=-zOzdx9okK4",
           "percent": 63,
           "hz": 0
@@ -11816,7 +11825,7 @@
       ],
       "run": [
         {
-          "user": "Guit Guit",
+          "user": "GuitGuit",
           "link": "https://www.youtube.com/watch?v=-__1UXbUl3k",
           "percent": "18-81",
           "hz": 240
@@ -12008,15 +12017,15 @@
     {
       "path": "astaroth",
       "name": "Astaroth",
-      "author": "Nucdev",
+      "author": "NucDev",
       "creators": [
         "mariner",
-        "Nucdev"
+        "NucDev"
       ],
-      "verifier": "Nucdev",
+      "verifier": "NucDev",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=mEsAmQjMI_U",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
@@ -12031,7 +12040,7 @@
       ],
       "records": [
         {
-          "user": "Nucdev",
+          "user": "NucDev",
           "link": "https://www.youtube.com/watch?v=AaOPcZ2lczM",
           "percent": 40,
           "hz": 240
@@ -12039,7 +12048,7 @@
       ],
       "run": [
         {
-          "user": "Nucdev",
+          "user": "NucDev",
           "link": "https://www.youtube.com/watch?v=AaOPcZ2lczM",
           "percent": "37-100",
           "hz": 0
@@ -12157,14 +12166,14 @@
       "verifier": "Swiborg",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=sEzPNnH7pZI",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
       "length": 101,
       "percentToQualify": 1,
       "percentFinished": 0,
-      "lastUpd": "23.10.2025",
+      "lastUpd": "24.11.2026",
       "tags": [
         "Long",
         "Layout"
@@ -12687,8 +12696,8 @@
       "records": [
         {
           "user": "Krowsong",
-          "link": "https://www.youtube.com/watch?v=mynFJNQH8VE",
-          "percent": 72,
+          "link": "https://youtu.be/2t7-eH8hGuo",
+          "percent": 74,
           "hz": 240
         }
       ],
@@ -12939,6 +12948,55 @@
       "sort_order": 259
     },
     {
+      "path": "bassline junkie",
+      "name": "BASSLINE JUNKIE",
+      "author": "MCBIGMACPLAYZ",
+      "creators": [
+        "MCBIGMACPLAYZ"
+      ],
+      "verifier": "Karma",
+      "verification": "https://www.youtube.com/watch?v=db_V19gW0rI&pp=ygUTYmFzc2xpbmUganVua2llICBnZA%3D%3D",
+      "showcase": "https://youtu.be/4XVD5UzrCpM",
+      "thumbnail": null,
+      "frameCounter": "https://youtu.be/I5k_8w5ru8o?si=IzDLwozDzemQffSk",
+      "id": "143300771",
+      "rating": 1,
+      "length": 108,
+      "percentToQualify": 1,
+      "percentFinished": 100,
+      "lastUpd": "02.05.2026",
+      "tags": [
+        "Long",
+        "Public",
+        "Finished",
+        "Verified",
+        "NC",
+        "NoNG",
+        "Unrated"
+      ],
+      "records": [
+        {
+          "user": "none",
+          "link": "",
+          "percent": 0,
+          "hz": 0
+        }
+      ],
+      "run": [
+        {
+          "user": "none",
+          "link": "",
+          "percent": "0",
+          "hz": 0
+        }
+      ],
+      "isVerified": true,
+      "isMain": false,
+      "isFuture": false,
+      "benchmark": false,
+      "sort_order": 260
+    },
+    {
       "path": "innards xarve",
       "name": "unnerfed innards",
       "author": "xarve & Tolstyh",
@@ -12985,7 +13043,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 260
+      "sort_order": 261
     },
     {
       "path": "allopsychic",
@@ -13029,7 +13087,7 @@
       "isMain": false,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 261
+      "sort_order": 262
     },
     {
       "path": "subterminal point",
@@ -13077,7 +13135,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 262
+      "sort_order": 263
     },
     {
       "path": "lunoshe processing",
@@ -13121,7 +13179,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 263
+      "sort_order": 264
     },
     {
       "path": "snowblind",
@@ -13170,7 +13228,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 264
+      "sort_order": 265
     },
     {
       "path": "diebtch",
@@ -13229,7 +13287,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 265
+      "sort_order": 266
     },
     {
       "path": "kocmoc",
@@ -13287,7 +13345,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 266
+      "sort_order": 267
     },
     {
       "path": "methhead",
@@ -13334,7 +13392,7 @@
       "isMain": false,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 267
+      "sort_order": 268
     },
     {
       "path": "centipede",
@@ -13384,7 +13442,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 268
+      "sort_order": 269
     },
     {
       "path": "xciii",
@@ -13425,7 +13483,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 269
+      "sort_order": 270
     },
     {
       "path": "andron",
@@ -13467,7 +13525,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 270
+      "sort_order": 271
     },
     {
       "path": "atomic_cannon_prime",
@@ -13527,7 +13585,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 271
+      "sort_order": 272
     },
     {
       "path": "being_home",
@@ -13575,7 +13633,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 272
+      "sort_order": 273
     },
     {
       "path": "void",
@@ -13635,7 +13693,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 273
+      "sort_order": 274
     },
     {
       "path": "in stasis",
@@ -13677,7 +13735,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 274
+      "sort_order": 275
     },
     {
       "path": "deimos (itshybrid)",
@@ -13739,7 +13797,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 275
+      "sort_order": 276
     },
     {
       "path": "chil",
@@ -13786,7 +13844,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 276
+      "sort_order": 277
     },
     {
       "path": "peach vomit",
@@ -13828,7 +13886,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 277
+      "sort_order": 278
     },
     {
       "path": "flyleaf",
@@ -13876,7 +13934,7 @@
       "isMain": false,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 278
+      "sort_order": 279
     },
     {
       "path": "infernoplex",
@@ -13917,7 +13975,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 279
+      "sort_order": 280
     },
     {
       "path": "artemis",
@@ -13958,7 +14016,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 280
+      "sort_order": 281
     },
     {
       "path": "bellatrix",
@@ -14005,7 +14063,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 281
+      "sort_order": 282
     },
     {
       "path": "wocky circles",
@@ -14053,7 +14111,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 282
+      "sort_order": 283
     },
     {
       "path": "hell affinity",
@@ -14104,7 +14162,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 283
+      "sort_order": 284
     },
     {
       "path": "lunatic eyes",
@@ -14153,7 +14211,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 284
+      "sort_order": 285
     },
     {
       "path": "reckless",
@@ -14196,7 +14254,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 285
+      "sort_order": 286
     },
     {
       "path": "capyhouse",
@@ -14240,7 +14298,7 @@
       "isMain": false,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 286
+      "sort_order": 287
     },
     {
       "path": "subconscious",
@@ -14288,7 +14346,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 287
+      "sort_order": 288
     },
     {
       "path": "zorin",
@@ -14335,7 +14393,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 288
+      "sort_order": 289
     },
     {
       "path": "prismline",
@@ -14393,7 +14451,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 289
+      "sort_order": 290
     },
     {
       "path": "ground fella",
@@ -14436,7 +14494,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 290
+      "sort_order": 291
     },
     {
       "path": "snowdrive",
@@ -14478,7 +14536,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 291
+      "sort_order": 292
     },
     {
       "path": "sakupen circles",
@@ -14534,55 +14592,6 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 292
-    },
-    {
-      "path": "bassline junkie",
-      "name": "BASSLINE JUNKIE",
-      "author": "MCBIGMACPLAYZ",
-      "creators": [
-        "MCBIGMACPLAYZ"
-      ],
-      "verifier": "Karma",
-      "verification": "https://www.youtube.com/watch?v=db_V19gW0rI&pp=ygUTYmFzc2xpbmUganVua2llICBnZA%3D%3D",
-      "showcase": "https://youtu.be/4XVD5UzrCpM",
-      "thumbnail": null,
-      "frameCounter": "https://youtu.be/I5k_8w5ru8o?si=IzDLwozDzemQffSk",
-      "id": "143300771",
-      "rating": 1,
-      "length": 108,
-      "percentToQualify": 1,
-      "percentFinished": 100,
-      "lastUpd": "02.05.2026",
-      "tags": [
-        "Long",
-        "Public",
-        "Finished",
-        "Verified",
-        "NC",
-        "NoNG",
-        "Unrated"
-      ],
-      "records": [
-        {
-          "user": "none",
-          "link": "",
-          "percent": 0,
-          "hz": 0
-        }
-      ],
-      "run": [
-        {
-          "user": "none",
-          "link": "",
-          "percent": "0",
-          "hz": 0
-        }
-      ],
-      "isVerified": true,
-      "isMain": false,
-      "isFuture": false,
-      "benchmark": false,
       "sort_order": 293
     },
     {
@@ -14590,7 +14599,7 @@
       "name": "The Salt Factory",
       "author": "[cherry] team // Inex & Eiriley",
       "creators": [
-        "Nickname09",
+        "Nickname",
         "Eiriley",
         "Inex",
         "Yakov47",
@@ -14601,7 +14610,7 @@
         "Relix",
         "Acvan"
       ],
-      "verifier": "Nickname09",
+      "verifier": "Nickname",
       "verification": "https://www.youtube.com/watch?v=lQ7M-Sgov24",
       "showcase": "https://youtu.be/6ufVM6bt2rY",
       "thumbnail": null,
@@ -14736,7 +14745,7 @@
         "haizenberg",
         "ZinkZeta"
       ],
-      "verifier": "Scorchtape",
+      "verifier": "Scotchtape",
       "verification": "https://youtu.be/JBZ-lrBgkl0?si=E9KJBF94vObsSxoZ",
       "showcase": "https://youtu.be/gdv46xO8DRc",
       "thumbnail": null,
@@ -15273,14 +15282,14 @@
       "verifier": "Zoink",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=CvGiV3HEJx0",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
       "length": 108,
       "percentToQualify": 1,
       "percentFinished": 15,
-      "lastUpd": "21.11.2025",
+      "lastUpd": "31.01.2026",
       "tags": [
         "Long"
       ],
@@ -15365,10 +15374,10 @@
         "Bli",
         "ivyteal"
       ],
-      "verifier": "LordVaderCraft",
+      "verifier": "LordVadercraft",
       "verification": "https://www.youtube.com/watch?v=yvLwiOy3KEA",
       "showcase": "https://www.youtube.com/watch?v=m-K_rTnRrLA",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "95851008",
       "rating": 1,
@@ -15702,52 +15711,6 @@
       "sort_order": 314
     },
     {
-      "path": "amy",
-      "name": "AMY",
-      "author": "LViZeris",
-      "creators": [
-        "LViZeris"
-      ],
-      "verifier": "Ekskriptin",
-      "verification": "https://youtu.be/r5TE8YczBgQ",
-      "showcase": "https://youtu.be/xdA10zstw0U",
-      "thumbnail": null,
-      "frameCounter": null,
-      "id": "148120101",
-      "rating": 1,
-      "length": 0,
-      "percentToQualify": 1,
-      "percentFinished": 0,
-      "lastUpd": "11.11.2026",
-      "tags": [
-        "Finished",
-        "Public",
-        "Unrated",
-        "Long"
-      ],
-      "records": [
-        {
-          "user": "none",
-          "link": "",
-          "percent": 0,
-          "hz": 0
-        }
-      ],
-      "run": [
-        {
-          "user": "none",
-          "link": "",
-          "percent": "0",
-          "hz": 0
-        }
-      ],
-      "isVerified": true,
-      "isMain": true,
-      "isFuture": false,
-      "benchmark": false,
-      "sort_order": 315
-    },
-    {
       "path": "shadow of the past",
       "name": "Shadow Of The Past",
       "author": "ViZeris",
@@ -15792,7 +15755,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 316
+      "sort_order": 315
     },
     {
       "path": "ace",
@@ -15839,6 +15802,52 @@
       "isVerified": true,
       "isMain": true,
       "isFuture": true,
+      "benchmark": false,
+      "sort_order": 316
+    },
+    {
+      "path": "amy",
+      "name": "AMY",
+      "author": "LViZeris",
+      "creators": [
+        "LViZeris"
+      ],
+      "verifier": "Ekskriptin",
+      "verification": "https://youtu.be/r5TE8YczBgQ",
+      "showcase": "https://youtu.be/xdA10zstw0U",
+      "thumbnail": null,
+      "frameCounter": null,
+      "id": "148120101",
+      "rating": 1,
+      "length": 0,
+      "percentToQualify": 1,
+      "percentFinished": 0,
+      "lastUpd": "11.11.2026",
+      "tags": [
+        "Finished",
+        "Public",
+        "Unrated",
+        "Long"
+      ],
+      "records": [
+        {
+          "user": "none",
+          "link": "",
+          "percent": 0,
+          "hz": 0
+        }
+      ],
+      "run": [
+        {
+          "user": "none",
+          "link": "",
+          "percent": "0",
+          "hz": 0
+        }
+      ],
+      "isVerified": true,
+      "isMain": true,
+      "isFuture": false,
       "benchmark": false,
       "sort_order": 317
     },
@@ -17219,7 +17228,7 @@
       "creators": [],
       "verifier": "Lomeno",
       "verification": "",
-      "showcase": "https://www.youtube.com/watch?v=zYJIrh1JPvY",
+      "showcase": "https://www.youtube.com/watch?v=QpeEYUoJHlQ",
       "thumbnail": null,
       "frameCounter": null,
       "id": "private",
@@ -17227,7 +17236,7 @@
       "length": 78,
       "percentToQualify": 1,
       "percentFinished": 50,
-      "lastUpd": "18.11.2025",
+      "lastUpd": "03.10.2026",
       "tags": [
         "Long",
         "NONG"
@@ -17721,7 +17730,7 @@
         "IceboxOG",
         "whyfour4"
       ],
-      "verifier": "turtlgd",
+      "verifier": "turtl",
       "verification": "https://www.youtube.com/watch?v=Y4EOxGXp5vo",
       "showcase": "https://youtu.be/y79mUXgeehg",
       "thumbnail": null,
@@ -18774,7 +18783,7 @@
         "Liquidox",
         "ssskkk"
       ],
-      "verifier": "Xalval",
+      "verifier": "xalval",
       "verification": "https://www.youtube.com/watch?v=PH_IClT_EhU",
       "showcase": "https://youtu.be/PQ3SJBLzrRI?si=oKunqFR7vOmKqUsP",
       "thumbnail": "https://www.youtube.com/watch?v=PH_IClT_EhU",
@@ -19912,10 +19921,10 @@
         "Infer355",
         "AgusYT"
       ],
-      "verifier": "LordVaderCraft",
+      "verifier": "LordVadercraft",
       "verification": "https://youtu.be/8xRtf2OqdfQ?si=ZvIWLGJAJCy2T2ZV",
       "showcase": "https://www.youtube.com/watch?v=FTMyYg936zk",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "119174956",
       "rating": 1,
@@ -21012,7 +21021,7 @@
       "length": 100,
       "percentToQualify": 1,
       "percentFinished": 90,
-      "lastUpd": "02.09.2025",
+      "lastUpd": "01.11.2026",
       "tags": [
         "Long"
       ],
@@ -23650,14 +23659,14 @@
       "verifier": "GoKill",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=DTMCT7835r8",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
       "length": 90,
       "percentToQualify": 1,
       "percentFinished": 10,
-      "lastUpd": "15.11.2025",
+      "lastUpd": "12.11.2026",
       "tags": [
         "Long",
         "Remake"
@@ -23911,7 +23920,7 @@
       "length": 179,
       "percentToQualify": 1,
       "percentFinished": 100,
-      "lastUpd": "23.11.2025",
+      "lastUpd": "27.07.2026",
       "tags": [
         "Finished",
         "Verifying",
@@ -24971,7 +24980,7 @@
       "creators": [
         "kwipkat"
       ],
-      "verifier": "LordVaderCraft",
+      "verifier": "LordVadercraft",
       "verification": "https://www.youtube.com/watch?v=mWTqh3X00yM",
       "showcase": "https://youtu.be/9QoecJbSKwY",
       "thumbnail": null,
@@ -25648,7 +25657,7 @@
     },
     {
       "id": 334,
-      "name": "https://www.youtube.com/watch?v=iEWLIysUEpc",
+      "name": "THEGUHDSJ38",
       "placement": "50",
       "link": "https://youtu.be/BaKclZk1FpE?si=v8VFdibji5tFOcgO",
       "sort_order": null,

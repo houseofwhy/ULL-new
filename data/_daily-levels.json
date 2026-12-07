@@ -594,6 +594,12 @@
       "path": "ex vacuo",
       "name": "Ex Vacuo",
       "rank": 125
+    },
+    {
+      "date": "2026-12-07",
+      "path": "max_nrg",
+      "name": "MAX NRG",
+      "rank": 164
     }
   ]
 }
