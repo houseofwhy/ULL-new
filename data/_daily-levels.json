@@ -600,6 +600,12 @@
       "path": "max_nrg",
       "name": "MAX NRG",
       "rank": 164
+    },
+    {
+      "date": "2026-12-08",
+      "path": "the_aether_trial",
+      "name": "The Aether Trial",
+      "rank": 365
     }
   ]
 }
