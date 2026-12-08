@@ -2409,6 +2409,14 @@
       "retiredAt": null,
       "redirectTo": null
     },
+    "mouse2": {
+      "path": "mouse2",
+      "name": "mouse2",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "retiredAt": null,
+      "redirectTo": null
+    },
     "murasaki": {
       "path": "murasaki",
       "name": "MURASAKI",
