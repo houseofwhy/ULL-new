@@ -606,6 +606,12 @@
       "path": "the_aether_trial",
       "name": "The Aether Trial",
       "rank": 365
+    },
+    {
+      "date": "2026-12-09",
+      "path": "reckless",
+      "name": "RECKLESS",
+      "rank": 286
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T20:38:05.652Z",
+  "fetchedAt": "2026-12-09T05:56:31.482Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -95,7 +95,7 @@
       "length": 148,
       "percentToQualify": 1,
       "percentFinished": 90,
-      "lastUpd": "25.09.2026",
+      "lastUpd": "08.11.2026",
       "tags": [
         "XL",
         "Remake"
@@ -189,7 +189,7 @@
       "length": 98,
       "percentToQualify": 1,
       "percentFinished": 5,
-      "lastUpd": "10.08.2026",
+      "lastUpd": "16.11.2026",
       "tags": [
         "Long",
         "NC",
@@ -415,7 +415,7 @@
       "length": 261,
       "percentToQualify": 1,
       "percentFinished": 0,
-      "lastUpd": "06.01.2026",
+      "lastUpd": "13.11.2026",
       "tags": [
         "XXL",
         "Quality",
@@ -530,7 +530,7 @@
       "length": 190,
       "percentToQualify": 1,
       "percentFinished": 60,
-      "lastUpd": "08.07.2026",
+      "lastUpd": "05.12.2026",
       "tags": [
         "XL",
         "Quality",
@@ -664,7 +664,7 @@
       "length": 71,
       "percentToQualify": 32,
       "percentFinished": 35,
-      "lastUpd": "02.11.2026",
+      "lastUpd": "27.11.2026",
       "tags": [
         "Long",
         "Remake",
@@ -1262,7 +1262,7 @@
       "length": 300,
       "percentToQualify": 68,
       "percentFinished": 100,
-      "lastUpd": "30.09.2026",
+      "lastUpd": "31.10.2026",
       "tags": [
         "XXL",
         "Verifying",
@@ -1422,7 +1422,7 @@
       "length": 70,
       "percentToQualify": 1,
       "percentFinished": 100,
-      "lastUpd": "16.04.2026",
+      "lastUpd": "09.11.2026",
       "tags": [
         "Long",
         "Quality",
@@ -1511,7 +1511,7 @@
       "length": 341,
       "percentToQualify": 1,
       "percentFinished": 50,
-      "lastUpd": "26.10.2026",
+      "lastUpd": "23.11.2026",
       "tags": [
         "XXXL+",
         "Quality"
@@ -1596,7 +1596,7 @@
       "length": 70,
       "percentToQualify": 1,
       "percentFinished": 50,
-      "lastUpd": "19.11.2026",
+      "lastUpd": "06.12.2026",
       "tags": [
         "Layout"
       ],
@@ -1922,7 +1922,7 @@
       "length": 150,
       "percentToQualify": 1,
       "percentFinished": 0,
-      "lastUpd": "17.05.2026",
+      "lastUpd": "10.11.2026",
       "tags": [
         "Layout",
         "XL",
@@ -2236,7 +2236,7 @@
     {
       "path": "scarlet sirius",
       "name": "Scarlet Sirius",
-      "author": "TrueOmega & adoluvsu",
+      "author": "TrueOmega & ado",
       "creators": [
         "Nikrodox",
         "Loogiah",
@@ -2265,7 +2265,7 @@
       "length": 84,
       "percentToQualify": 1,
       "percentFinished": 100,
-      "lastUpd": "15.04.2026",
+      "lastUpd": "28.10.2026",
       "tags": [
         "Long",
         "Finished"
@@ -2611,7 +2611,7 @@
       "length": 141,
       "percentToQualify": 1,
       "percentFinished": 25,
-      "lastUpd": "01.08.2026",
+      "lastUpd": "30.10.2026",
       "tags": [
         "XL"
       ],
@@ -2902,7 +2902,7 @@
       "length": 83,
       "percentToQualify": 1,
       "percentFinished": 100,
-      "lastUpd": "14.07.2026",
+      "lastUpd": "30.10.2026",
       "tags": [
         "Long",
         "Verifying",
@@ -3859,7 +3859,7 @@
       "length": 134,
       "percentToQualify": 1,
       "percentFinished": 35,
-      "lastUpd": "14.10.2026",
+      "lastUpd": "10.11.2026",
       "tags": [
         "XL"
       ],
@@ -4033,7 +4033,7 @@
       "length": 120,
       "percentToQualify": 1,
       "percentFinished": 50,
-      "lastUpd": "30.07.2026",
+      "lastUpd": "07.12.2026",
       "tags": [
         "XL"
       ],
@@ -4086,7 +4086,7 @@
       "length": 64,
       "percentToQualify": 1,
       "percentFinished": 100,
-      "lastUpd": "06.07.2026",
+      "lastUpd": "07.11.2026",
       "tags": [
         "Long",
         "Quality",
@@ -4221,7 +4221,7 @@
       "length": 194,
       "percentToQualify": 1,
       "percentFinished": 90,
-      "lastUpd": "08.08.2026",
+      "lastUpd": "02.12.2026",
       "tags": [
         "XL"
       ],
@@ -5034,14 +5034,14 @@
       "verifier": "unknown",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=wHoBGvOSVHc",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
       "length": 152,
       "percentToQualify": 1,
       "percentFinished": 15,
-      "lastUpd": "14.04.2026",
+      "lastUpd": "24.11.2026",
       "tags": [
         "XL",
         "NONG"
@@ -5189,7 +5189,7 @@
       "length": 69,
       "percentToQualify": 1,
       "percentFinished": 100,
-      "lastUpd": "09.08.2026",
+      "lastUpd": "19.11.2026",
       "tags": [
         "Finished",
         "Verifying",
@@ -6185,7 +6185,7 @@
       "name": "SILVERROT",
       "author": "RollTheDice",
       "creators": [],
-      "verifier": "JohnLikesDiamond, turtl",
+      "verifier": "Unknown",
       "verification": "https://www.youtube.com/watch?v=BNb4hilpezA",
       "showcase": "",
       "thumbnail": null,
@@ -6195,7 +6195,7 @@
       "length": 0,
       "percentToQualify": 1,
       "percentFinished": 0,
-      "lastUpd": "25.11.2026",
+      "lastUpd": "30.11.2026",
       "tags": [
         "Finished",
         "Medium",
@@ -7559,7 +7559,7 @@
       "length": 100,
       "percentToQualify": 1,
       "percentFinished": 15,
-      "lastUpd": "09.07.2026",
+      "lastUpd": "08.12.2026",
       "tags": [
         "Long",
         "Quality"
@@ -7612,7 +7612,7 @@
       "length": 151,
       "percentToQualify": 1,
       "percentFinished": 7,
-      "lastUpd": "05/10/2026",
+      "lastUpd": "24.11.2026",
       "tags": [
         "XL",
         "NONG",
@@ -8892,10 +8892,10 @@
       ],
       "records": [
         {
-          "user": "Doggie",
-          "link": "https://youtu.be/TBU67_14R9w?t=3432",
+          "user": "none",
+          "link": "",
           "percent": 0,
-          "hz": 100
+          "hz": 0
         }
       ],
       "run": [
@@ -8936,7 +8936,7 @@
       "length": 53,
       "percentToQualify": 1,
       "percentFinished": 85,
-      "lastUpd": "31.08.2026",
+      "lastUpd": "31.10.2026",
       "tags": [
         "Long"
       ],
@@ -9686,8 +9686,8 @@
       "records": [
         {
           "user": "noxell",
-          "link": "https://www.youtube.com/watch?v=q9Nsib6pdoU",
-          "percent": 46,
+          "link": "https://www.youtube.com/watch?v=ob0XBKyC5Zs",
+          "percent": 68,
           "hz": 240
         }
       ],
@@ -10102,7 +10102,7 @@
       "length": 144,
       "percentToQualify": 1,
       "percentFinished": 70,
-      "lastUpd": "10.01.2026",
+      "lastUpd": "18.11.2026",
       "tags": [
         "XL"
       ],
@@ -10521,7 +10521,7 @@
       "length": 56,
       "percentToQualify": 1,
       "percentFinished": 10,
-      "lastUpd": "30.05.2026",
+      "lastUpd": "10.11.2026",
       "tags": [
         "Long",
         "Quality",
@@ -10606,7 +10606,7 @@
       "length": 94,
       "percentToQualify": 1,
       "percentFinished": 35,
-      "lastUpd": "26.6.2026",
+      "lastUpd": "30.11.2026",
       "tags": [
         "Long",
         "NONG"
@@ -10689,7 +10689,7 @@
       "length": 79,
       "percentToQualify": 1,
       "percentFinished": 60,
-      "lastUpd": "06.02.2026",
+      "lastUpd": "07.12.2026",
       "tags": [
         "Long",
         "Quality"
@@ -12257,7 +12257,7 @@
       "length": 108,
       "percentToQualify": 1,
       "percentFinished": 60,
-      "lastUpd": "28.09.2026",
+      "lastUpd": "7.12.2026",
       "tags": [
         "Long",
         "Quality",
@@ -14871,7 +14871,7 @@
       "length": 0,
       "percentToQualify": 1,
       "percentFinished": 80,
-      "lastUpd": "26.08.2026",
+      "lastUpd": "16.11.2026",
       "tags": [
         "Long",
         "Remake"
@@ -15010,14 +15010,14 @@
       "verifier": "unknown",
       "verification": "",
       "showcase": "https://youtu.be/IzxAlxAVvXk?si=9991V6D_sfTxcdko",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
       "length": 145,
       "percentToQualify": 1,
       "percentFinished": 80,
-      "lastUpd": "01.01.2026",
+      "lastUpd": "24.11.2026",
       "tags": [
         "XL",
         "Remake"
@@ -18710,7 +18710,7 @@
       "length": 496,
       "percentToQualify": 1,
       "percentFinished": 70,
-      "lastUpd": "06.10.2026",
+      "lastUpd": "08.12.2026",
       "tags": [
         "XXXL"
       ],
@@ -20481,7 +20481,7 @@
       "length": 70,
       "percentToQualify": 1,
       "percentFinished": 100,
-      "lastUpd": "31.08.2026",
+      "lastUpd": "18.11.2026",
       "tags": [
         "Finished",
         "Quality",
@@ -20634,7 +20634,7 @@
       "length": 84,
       "percentToQualify": 1,
       "percentFinished": 50,
-      "lastUpd": "25.10.2026",
+      "lastUpd": "16.11.2026",
       "tags": [
         "Long"
       ],
@@ -20740,7 +20740,7 @@
       "length": 97,
       "percentToQualify": 1,
       "percentFinished": 90,
-      "lastUpd": "12.07.2026",
+      "lastUpd": "25.11.2026",
       "tags": [
         "Long",
         "Remake"
@@ -23711,7 +23711,7 @@
       "length": 90,
       "percentToQualify": 1,
       "percentFinished": 10,
-      "lastUpd": "12.11.2026",
+      "lastUpd": "06.12.2026",
       "tags": [
         "Long",
         "Remake"
@@ -26745,6 +26745,14 @@
       "name": "forget",
       "placement": "?",
       "link": "https://www.youtube.com/watch?v=PoJWXJ40i6s",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 498,
+      "name": "Noisy Blast",
+      "placement": "50",
+      "link": "https://youtu.be/Oh7b3of92kg",
       "sort_order": null,
       "indefinite": 0
     }
