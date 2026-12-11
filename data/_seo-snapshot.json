@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T10:31:19.918Z",
+  "fetchedAt": "2026-12-11T04:30:57.133Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -3709,7 +3709,7 @@
       "name": "Silent Jumper",
       "author": "ThePurgatory",
       "creators": [],
-      "verifier": "Monodynamics",
+      "verifier": "GreenZz",
       "verification": "",
       "showcase": "https://youtu.be/8FGSywo2X6Y?si=-G-HDwKsjl4Hw4Ok",
       "thumbnail": null,
@@ -3722,22 +3722,23 @@
       "lastUpd": "03.05.2026",
       "tags": [
         "Long",
-        "Remake"
+        "Remake",
+        "Finished"
       ],
       "records": [
         {
-          "user": "none",
-          "link": "",
-          "percent": 0,
-          "hz": 0
+          "user": "GreenZz",
+          "link": "https://www.youtube.com/watch?v=Cw-n-qCYqss",
+          "percent": 42,
+          "hz": 240
         }
       ],
       "run": [
         {
           "user": "GreenZz",
-          "link": "https://youtu.be/49fZIFdlEac?si=DimWSgQdZA9hdqR5",
-          "percent": "57-100",
-          "hz": 0
+          "link": "https://www.youtube.com/watch?v=Cw-n-qCYqss",
+          "percent": "22-100",
+          "hz": 240
         }
       ],
       "isVerified": false,
