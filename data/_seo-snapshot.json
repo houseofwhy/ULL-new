@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T04:42:30.670Z",
+  "fetchedAt": "2026-12-13T20:05:53.351Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -713,11 +713,10 @@
       "rating": 1,
       "length": 68,
       "percentToQualify": 1,
-      "percentFinished": 0,
-      "lastUpd": "06.10.2026",
+      "percentFinished": 20,
+      "lastUpd": "09.12.2026",
       "tags": [
-        "Long",
-        "Layout"
+        "Long"
       ],
       "records": [
         {
@@ -790,7 +789,7 @@
       "creators": [
         "Kondziu & More | Unknown"
       ],
-      "verifier": "Dramel",
+      "verifier": "Zwariowany Wojtek",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=kBtedf_Ic2s",
       "thumbnail": null,
@@ -800,7 +799,7 @@
       "length": 105,
       "percentToQualify": 1,
       "percentFinished": 100,
-      "lastUpd": "20.04.2026",
+      "lastUpd": "30.07.2026",
       "tags": [
         "Long",
         "Public",
@@ -1033,14 +1032,14 @@
       "verifier": "unknown",
       "verification": "",
       "showcase": "https://youtu.be/SP2H_48GdVw?si=99vIceb4JKUgafHU",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
       "length": 188,
       "percentToQualify": 1,
       "percentFinished": 35,
-      "lastUpd": "26.12.2025",
+      "lastUpd": "07.12.2026",
       "tags": [
         "XL",
         "NC"
@@ -1085,7 +1084,7 @@
       "length": 175,
       "percentToQualify": 1,
       "percentFinished": 7,
-      "lastUpd": "21.11.2026",
+      "lastUpd": "05.12.2026",
       "tags": [
         "XL",
         "Layout"
@@ -1187,7 +1186,7 @@
       "length": 131,
       "percentToQualify": 20,
       "percentFinished": 100,
-      "lastUpd": "16.04.2026",
+      "lastUpd": "13.12.2026",
       "tags": [
         "Finished",
         "Verifying",
@@ -1370,7 +1369,7 @@
       "length": 103,
       "percentToQualify": 48,
       "percentFinished": 100,
-      "lastUpd": "27.01.2026",
+      "lastUpd": "26.10.2026",
       "tags": [
         "Quality",
         "Long",
@@ -1688,7 +1687,7 @@
       "length": 77,
       "percentToQualify": 1,
       "percentFinished": 100,
-      "lastUpd": "27.04.2026",
+      "lastUpd": "18.11.2026",
       "tags": [
         "Long",
         "Finished",
@@ -1797,7 +1796,7 @@
       "length": 212,
       "percentToQualify": 1,
       "percentFinished": 90,
-      "lastUpd": "18.06.2026",
+      "lastUpd": "10.11.2026",
       "tags": [
         "XXL"
       ],
@@ -1918,14 +1917,14 @@
       "verifier": "Open Verification",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=YG-kBQMDuiw",
-      "thumbnail": "",
+      "thumbnail": null,
       "frameCounter": null,
       "id": "131249343",
       "rating": 1,
       "length": 5784,
       "percentToQualify": 12,
       "percentFinished": 100,
-      "lastUpd": "11.01.2026",
+      "lastUpd": "08.05.2026",
       "tags": [
         "XXXL",
         "Public",
@@ -2291,7 +2290,7 @@
       "creators": [],
       "verifier": "Diamond",
       "verification": "",
-      "showcase": " https://youtu.be/7Ajy91p4FBg?si=tK9jSH-VgSHQy2H3",
+      "showcase": "https://www.youtube.com/watch?v=q5FUR3MH58U",
       "thumbnail": "https://i.imgur.com/5ucSMlR.png",
       "frameCounter": null,
       "id": "private",
@@ -2299,7 +2298,7 @@
       "length": 146,
       "percentToQualify": 1,
       "percentFinished": 90,
-      "lastUpd": "01.07.2026",
+      "lastUpd": "11.08.2026",
       "tags": [
         "XL",
         "NONG"
@@ -2788,7 +2787,7 @@
       "length": 134,
       "percentToQualify": 1,
       "percentFinished": 35,
-      "lastUpd": "10.11.2026",
+      "lastUpd": "09.12.2026",
       "tags": [
         "XL"
       ],
@@ -2875,7 +2874,7 @@
       "length": 43,
       "percentToQualify": 1,
       "percentFinished": 5,
-      "lastUpd": "01.09.2026",
+      "lastUpd": "09.12.2026",
       "tags": [
         "Medium"
       ],
@@ -13228,7 +13227,7 @@
       "length": 69,
       "percentToQualify": 1,
       "percentFinished": 25,
-      "lastUpd": "25.08.2026",
+      "lastUpd": "08.12.2026",
       "tags": [
         "Long"
       ],
@@ -15013,7 +15012,7 @@
         "SadeceYavuz",
         "quadrixz"
       ],
-      "verifier": "unknown",
+      "verifier": "DemonOB",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=YEiMhiK34nY",
       "thumbnail": "https://www.youtube.com/watch?v=UT1HsWbet5c",
@@ -18445,15 +18444,15 @@
       "creators": [],
       "verifier": "unknown",
       "verification": "",
-      "showcase": "https://www.youtube.com/watch?v=FcvfWRmKbxk",
+      "showcase": "https://youtu.be/N2473aHMbmA",
       "thumbnail": null,
       "frameCounter": null,
       "id": "private",
       "rating": 1,
       "length": 99,
       "percentToQualify": 1,
-      "percentFinished": 30,
-      "lastUpd": "01.01.2026",
+      "percentFinished": 75,
+      "lastUpd": "03.12.2026",
       "tags": [
         "Long"
       ],
