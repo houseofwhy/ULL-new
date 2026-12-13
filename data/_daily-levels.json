@@ -630,6 +630,12 @@
       "path": "battle_of_the_shades",
       "name": "Battle of the Shades",
       "rank": 250
+    },
+    {
+      "date": "2026-12-13",
+      "path": "nibelheim",
+      "name": "Nibelheim",
+      "rank": 29
     }
   ]
 }
