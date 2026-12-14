@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T20:05:53.351Z",
+  "fetchedAt": "2026-12-14T09:00:18.010Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -3127,7 +3127,7 @@
       "length": 88,
       "percentToQualify": 1,
       "percentFinished": 85,
-      "lastUpd": "13.12.2025",
+      "lastUpd": "17.08.2026",
       "tags": [
         "Long",
         "Quality"
@@ -26206,7 +26206,7 @@
     {
       "id": 301,
       "name": "Narine",
-      "placement": "20",
+      "placement": "50",
       "link": "https://youtu.be/9WGGm4_FKt0",
       "sort_order": null,
       "indefinite": 0
@@ -27234,6 +27234,14 @@
       "link": "https://www.youtube.com/watch?v=B_IT8_8X-1g",
       "sort_order": null,
       "indefinite": 1
+    },
+    {
+      "id": 501,
+      "name": "Levels",
+      "placement": "30",
+      "link": "https://www.youtube.com/watch?v=-KFuRVTLU0Q",
+      "sort_order": null,
+      "indefinite": 0
     }
   ],
   "editors": [
