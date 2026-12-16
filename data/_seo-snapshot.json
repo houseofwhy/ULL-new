@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T06:51:03.463Z",
+  "fetchedAt": "2026-12-16T03:00:12.487Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -27240,6 +27240,30 @@
       "name": "Levels",
       "placement": "30",
       "link": "https://www.youtube.com/watch?v=-KFuRVTLU0Q",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 502,
+      "name": "rigor mortis",
+      "placement": "75",
+      "link": "https://youtu.be/YEiMhiK34nY",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 503,
+      "name": "face the fright",
+      "placement": "75",
+      "link": "https://www.youtube.com/watch?v=iW-h4NNpaGw",
+      "sort_order": null,
+      "indefinite": 0
+    },
+    {
+      "id": 504,
+      "name": "adrenaline",
+      "placement": "50",
+      "link": "https://youtu.be/HwMUcbSG7ok?si=P9sSG9eV_nYRv2MO",
       "sort_order": null,
       "indefinite": 0
     }
