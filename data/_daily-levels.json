@@ -678,6 +678,12 @@
       "path": "aeternus",
       "name": "Aeternus",
       "rank": 1
+    },
+    {
+      "date": "2026-12-21",
+      "path": "apollyon_murkkat",
+      "name": "Apollyon (murkkat)",
+      "rank": 250
     }
   ]
 }
