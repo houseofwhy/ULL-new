@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T16:59:42.369Z",
+  "fetchedAt": "2026-12-22T22:13:24.398Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -7179,10 +7179,16 @@
       ],
       "run": [
         {
-          "user": "none",
-          "link": "",
-          "percent": "0",
-          "hz": 0
+          "user": "kirce",
+          "link": "https://www.youtube.com/watch?v=TxZMgkxWOAk&start=6756",
+          "percent": "86",
+          "hz": 720
+        },
+        {
+          "user": "kirce",
+          "link": "https://www.youtube.com/live/TxZMgkxWOAk?si=OkgFv8xLRa61rA-J",
+          "percent": "39-100",
+          "hz": 720
         }
       ],
       "isVerified": false,
