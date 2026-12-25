@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T06:33:53.936Z",
+  "fetchedAt": "2026-12-25T14:56:16.257Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -5314,15 +5314,15 @@
         {
           "user": "Wity",
           "link": "",
-          "percent": 35,
+          "percent": 46,
           "hz": 240
         }
       ],
       "run": [
         {
           "user": "Wity",
-          "link": "https://youtu.be/c9lULdirQhI?si=LiVLmP6aJXflacaE",
-          "percent": "62-100",
+          "link": "https://youtu.be/MoeMb2QJUf4",
+          "percent": "57-100",
           "hz": 240
         }
       ],
@@ -14465,10 +14465,10 @@
       ],
       "run": [
         {
-          "user": "none",
-          "link": "",
-          "percent": "0",
-          "hz": 0
+          "user": "puffles",
+          "link": "https://discord.com/channels/1098981048890703894/1275420095765680162/1585584029254819872",
+          "percent": "67-100",
+          "hz": 240
         }
       ],
       "isVerified": false,
@@ -14957,6 +14957,51 @@
       "sort_order": 300
     },
     {
+      "path": "diffraction",
+      "name": "Diffraction",
+      "author": "ggii",
+      "creators": [
+        "ggii & More | Unknown"
+      ],
+      "verifier": "GamingByte",
+      "verification": "https://youtu.be/bLURsJv_fKk",
+      "showcase": "https://youtu.be/1Scnfhsoq8Q?si=Rp1sn-ikL1z9xKhF",
+      "thumbnail": "https://i.ytimg.com/vi/vjU-rXmmVO4/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBjAo4NTQZdqJETSwTe1dtE7MDSCA",
+      "frameCounter": null,
+      "id": "154403962",
+      "rating": 1,
+      "length": 92,
+      "percentToQualify": 1,
+      "percentFinished": 100,
+      "lastUpd": "27.02.2026",
+      "tags": [
+        "Finished",
+        "Long",
+        "Unrated"
+      ],
+      "records": [
+        {
+          "user": "Gamingbyte",
+          "link": "154403962",
+          "percent": 100,
+          "hz": 240
+        }
+      ],
+      "run": [
+        {
+          "user": "none",
+          "link": "",
+          "percent": "0",
+          "hz": 0
+        }
+      ],
+      "isVerified": true,
+      "isMain": true,
+      "isFuture": true,
+      "benchmark": false,
+      "sort_order": 301
+    },
+    {
       "path": "the salt factory",
       "name": "The Salt Factory",
       "author": "[cherry] team // Inex & Eiriley",
@@ -15010,7 +15055,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 301
+      "sort_order": 302
     },
     {
       "path": "rigor mortis",
@@ -15054,7 +15099,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 302
+      "sort_order": 303
     },
     {
       "path": "master of puppets",
@@ -15189,7 +15234,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 303
+      "sort_order": 304
     },
     {
       "path": "lost_in_time_2",
@@ -15253,7 +15298,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 304
+      "sort_order": 305
     },
     {
       "path": "excalibur",
@@ -15302,7 +15347,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 305
+      "sort_order": 306
     },
     {
       "path": "silentlocked",
@@ -15362,7 +15407,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 306
+      "sort_order": 307
     },
     {
       "path": "forgotten power",
@@ -15406,7 +15451,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 307
+      "sort_order": 308
     },
     {
       "path": "down bass incarnate",
@@ -15448,7 +15493,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 308
+      "sort_order": 309
     },
     {
       "path": "memorized",
@@ -15490,7 +15535,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 309
+      "sort_order": 310
     },
     {
       "path": "map of problematique",
@@ -15532,7 +15577,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 310
+      "sort_order": 311
     },
     {
       "path": "fubuki",
@@ -15577,7 +15622,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 311
+      "sort_order": 312
     },
     {
       "path": "catastrophe",
@@ -15637,7 +15682,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 312
+      "sort_order": 313
     },
     {
       "path": "heavy energizer",
@@ -15678,7 +15723,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 313
+      "sort_order": 314
     },
     {
       "path": "diviners sage",
@@ -15726,7 +15771,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 314
+      "sort_order": 315
     },
     {
       "path": "eyes in the water",
@@ -15777,7 +15822,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 315
+      "sort_order": 316
     },
     {
       "path": "why",
@@ -15819,7 +15864,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 316
+      "sort_order": 317
     },
     {
       "path": "zanbot",
@@ -15867,7 +15912,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 317
+      "sort_order": 318
     },
     {
       "path": "convulsion",
@@ -15914,7 +15959,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 318
+      "sort_order": 319
     },
     {
       "path": "snowbound",
@@ -15961,7 +16006,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 319
+      "sort_order": 320
     },
     {
       "path": "supadupasonic",
@@ -16019,7 +16064,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 320
+      "sort_order": 321
     },
     {
       "path": "wild_roses",
@@ -16073,7 +16118,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 321
+      "sort_order": 322
     },
     {
       "path": "shadow of the past",
@@ -16120,7 +16165,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 322
+      "sort_order": 323
     },
     {
       "path": "amy",
@@ -16166,7 +16211,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 323
+      "sort_order": 324
     },
     {
       "path": "silent circles (bunny)",
@@ -16211,7 +16256,7 @@
       "isMain": false,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 324
+      "sort_order": 325
     },
     {
       "path": "firework",
@@ -16269,7 +16314,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": true,
-      "sort_order": 325
+      "sort_order": 326
     },
     {
       "path": "through the gates",
@@ -16322,7 +16367,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 326
+      "sort_order": 327
     },
     {
       "path": "apocalyptic trilogy",
@@ -16393,7 +16438,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 327
+      "sort_order": 328
     },
     {
       "path": "pinnacle of life",
@@ -16453,7 +16498,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 328
+      "sort_order": 329
     },
     {
       "path": "nervhell",
@@ -16507,7 +16552,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 329
+      "sort_order": 330
     },
     {
       "path": "tsuyosaareta",
@@ -16575,7 +16620,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 330
+      "sort_order": 331
     },
     {
       "path": "kosetsu",
@@ -16631,7 +16676,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 331
+      "sort_order": 332
     },
     {
       "path": "wistfully",
@@ -16679,7 +16724,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 332
+      "sort_order": 333
     },
     {
       "path": "blossom",
@@ -16734,7 +16779,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 333
+      "sort_order": 334
     },
     {
       "path": "blazeit",
@@ -16781,7 +16826,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 334
+      "sort_order": 335
     },
     {
       "path": "voltage",
@@ -16835,7 +16880,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 335
+      "sort_order": 336
     },
     {
       "path": "panic",
@@ -16879,7 +16924,7 @@
       "isMain": false,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 336
+      "sort_order": 337
     },
     {
       "path": "nomad",
@@ -16927,7 +16972,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 337
+      "sort_order": 338
     },
     {
       "path": "kintetsu",
@@ -16972,7 +17017,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 338
+      "sort_order": 339
     },
     {
       "path": "sky linudder",
@@ -17018,7 +17063,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 339
+      "sort_order": 340
     },
     {
       "path": "medusa",
@@ -17069,7 +17114,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 340
+      "sort_order": 341
     },
     {
       "path": "triathlon",
@@ -17116,7 +17161,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 341
+      "sort_order": 342
     },
     {
       "path": "nomas 64 segundos",
@@ -17166,7 +17211,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 342
+      "sort_order": 343
     },
     {
       "path": "natural disaster(thepurgatory)",
@@ -17210,7 +17255,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 343
+      "sort_order": 344
     },
     {
       "path": "loops_of_fury",
@@ -17258,7 +17303,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 344
+      "sort_order": 345
     },
     {
       "path": "fracture",
@@ -17307,7 +17352,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 345
+      "sort_order": 346
     },
     {
       "path": "poocubed",
@@ -17361,7 +17406,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 346
+      "sort_order": 347
     },
     {
       "path": "tragedy",
@@ -17406,7 +17451,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 347
+      "sort_order": 348
     },
     {
       "path": "maximum dosage",
@@ -17450,7 +17495,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 348
+      "sort_order": 349
     },
     {
       "path": "hazard duty pay",
@@ -17498,7 +17543,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 349
+      "sort_order": 350
     },
     {
       "path": "calibrate",
@@ -17545,7 +17590,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 350
+      "sort_order": 351
     },
     {
       "path": "maniac",
@@ -17586,7 +17631,7 @@
       "isMain": false,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 351
+      "sort_order": 352
     },
     {
       "path": "minusdry",
@@ -17635,7 +17680,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 352
+      "sort_order": 353
     },
     {
       "path": "deadlier clubstep",
@@ -17692,7 +17737,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 353
+      "sort_order": 354
     },
     {
       "path": "white_abyss",
@@ -17737,7 +17782,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 354
+      "sort_order": 355
     },
     {
       "path": "scarlet perdition",
@@ -17779,7 +17824,7 @@
       "isMain": false,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 355
+      "sort_order": 356
     },
     {
       "path": "neutron step",
@@ -17828,7 +17873,7 @@
       "isMain": false,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 356
+      "sort_order": 357
     },
     {
       "path": "arctic lights bug fi",
@@ -17855,8 +17900,8 @@
       "records": [
         {
           "user": "FoodyNooby",
-          "link": "https://x.com/foodynooby/status/2135156503799910575",
-          "percent": 44,
+          "link": "https://x.com/foodynooby/status/2135947047207637291",
+          "percent": 60,
           "hz": 240
         }
       ],
@@ -17872,7 +17917,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 357
+      "sort_order": 358
     },
     {
       "path": "soul_restoration",
@@ -17918,7 +17963,7 @@
       "isMain": false,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 358
+      "sort_order": 359
     },
     {
       "path": "the hallucination",
@@ -17967,7 +18012,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 359
+      "sort_order": 360
     },
     {
       "path": "blooming_blossoms",
@@ -18014,7 +18059,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 360
+      "sort_order": 361
     },
     {
       "path": "ankou",
@@ -18059,7 +18104,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 361
+      "sort_order": 362
     },
     {
       "path": "combustion",
@@ -18107,7 +18152,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 362
+      "sort_order": 363
     },
     {
       "path": "silentium dynamas",
@@ -18155,7 +18200,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 363
+      "sort_order": 364
     },
     {
       "path": "mouse2",
@@ -18202,7 +18247,7 @@
       "isMain": true,
       "isFuture": false,
       "benchmark": false,
-      "sort_order": 364
+      "sort_order": 365
     },
     {
       "path": "saul goodman",
@@ -18257,7 +18302,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 365
+      "sort_order": 366
     },
     {
       "path": "britney no sclears",
@@ -18304,7 +18349,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 366
+      "sort_order": 367
     },
     {
       "path": "stellar_night",
@@ -18351,7 +18396,7 @@
       "isMain": true,
       "isFuture": true,
       "benchmark": false,
-      "sort_order": 367
+      "sort_order": 368
     },
     {
       "path": "gaggatrondra",
@@ -18383,51 +18428,6 @@
         {
           "user": "Zeronium",
           "link": "https://youtu.be/A4G41vw6Cf0?si=ksjop9_xkbRB1Q-q",
-          "percent": 100,
-          "hz": 240
-        }
-      ],
-      "run": [
-        {
-          "user": "none",
-          "link": "",
-          "percent": "0",
-          "hz": 0
-        }
-      ],
-      "isVerified": true,
-      "isMain": true,
-      "isFuture": true,
-      "benchmark": false,
-      "sort_order": 368
-    },
-    {
-      "path": "diffraction",
-      "name": "Diffraction",
-      "author": "ggii",
-      "creators": [
-        "ggii & More | Unknown"
-      ],
-      "verifier": "GamingByte",
-      "verification": "https://youtu.be/bLURsJv_fKk",
-      "showcase": "https://youtu.be/1Scnfhsoq8Q?si=Rp1sn-ikL1z9xKhF",
-      "thumbnail": "https://i.ytimg.com/vi/vjU-rXmmVO4/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBjAo4NTQZdqJETSwTe1dtE7MDSCA",
-      "frameCounter": null,
-      "id": "154403962",
-      "rating": 1,
-      "length": 92,
-      "percentToQualify": 1,
-      "percentFinished": 100,
-      "lastUpd": "27.02.2026",
-      "tags": [
-        "Finished",
-        "Long",
-        "Unrated"
-      ],
-      "records": [
-        {
-          "user": "Gamingbyte",
-          "link": "154403962",
           "percent": 100,
           "hz": 240
         }
