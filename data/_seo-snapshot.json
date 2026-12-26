@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T19:30:05.239Z",
+  "fetchedAt": "2026-12-26T23:48:37.817Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -1633,20 +1633,34 @@
       "path": "nihilistic space",
       "name": "Nihilistic Space",
       "author": "ElectroBird, rubrum",
-      "creators": [],
-      "verifier": "",
+      "creators": [
+        "ElectroBird",
+        "rubrum",
+        "TheCatAstronaut",
+        "Datcat",
+        "leoorm",
+        "arct",
+        "Catio",
+        "filqh",
+        "Limit",
+        "rivvermeadows",
+        "Arrowgazi"
+      ],
+      "verifier": "Manu",
       "verification": "",
-      "showcase": "https://www.youtube.com/watch?v=tEH9cGIChRc",
+      "showcase": "https://youtu.be/zpRv3rI_Zdk",
       "thumbnail": "https://i.ytimg.com/vi/W4bEf-DUyqQ/maxresdefault.jpg",
       "frameCounter": null,
       "id": "private",
       "rating": 1,
       "length": 70,
       "percentToQualify": 1,
-      "percentFinished": 50,
-      "lastUpd": "06.12.2026",
+      "percentFinished": 100,
+      "lastUpd": "26.12.2026",
       "tags": [
-        "Layout"
+        "Finished",
+        "Long",
+        "Remake"
       ],
       "records": [
         {
