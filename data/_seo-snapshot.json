@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T06:56:05.783Z",
+  "fetchedAt": "2026-12-31T15:30:07.464Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -1664,18 +1664,18 @@
       ],
       "records": [
         {
-          "user": "none",
-          "link": "",
-          "percent": 0,
-          "hz": 0
+          "user": "manu",
+          "link": "https://x.com/manuw098/status/2138401042538901685",
+          "percent": 28,
+          "hz": 240
         }
       ],
       "run": [
         {
-          "user": "none",
-          "link": "",
-          "percent": "0",
-          "hz": 0
+          "user": "manu",
+          "link": "https://x.com/manuw098/status/2138460607255122139?s=20",
+          "percent": "66-93",
+          "hz": 240
         }
       ],
       "isVerified": false,
@@ -4038,8 +4038,8 @@
       "run": [
         {
           "user": "W3rty",
-          "link": "",
-          "percent": "58-100",
+          "link": "https://www.youtube.com/watch?v=KQ9KIATs8ik",
+          "percent": "43-100",
           "hz": 240
         }
       ],
@@ -4877,8 +4877,8 @@
       "records": [
         {
           "user": "marley",
-          "link": "Video: https://youtu.be/30Cmf9vjYh8",
-          "percent": 39,
+          "link": "https://www.youtube.com/watch?v=hnqK8VsjZf0 ",
+          "percent": 41,
           "hz": 240
         }
       ],
@@ -5969,10 +5969,10 @@
       ],
       "records": [
         {
-          "user": "buruc",
-          "link": "https://www.youtube.com/live/C23Ec5WLxvM?si=Jt1Jl9vnGCPcPQ8E",
-          "percent": 6,
-          "hz": 0
+          "user": "Duelo",
+          "link": "",
+          "percent": 7,
+          "hz": 240
         }
       ],
       "run": [
@@ -5980,7 +5980,7 @@
           "user": "buruc",
           "link": "https://www.youtube.com/live/Nv0cv593XOE?si=wf_hNAMSGWX7HAdl",
           "percent": "3-10",
-          "hz": 0
+          "hz": 240
         }
       ],
       "isVerified": false,
@@ -7715,9 +7715,9 @@
       ],
       "run": [
         {
-          "user": "Laban",
-          "link": "",
-          "percent": "79-100",
+          "user": "Star",
+          "link": "https://youtu.be/saQIjleUGdI",
+          "percent": "77-100",
           "hz": 240
         }
       ],
@@ -14480,8 +14480,8 @@
       "run": [
         {
           "user": "puffles",
-          "link": "https://discord.com/channels/1098981048890703894/1275420095765680162/1585584029254819872",
-          "percent": "67-100",
+          "link": "https://cdn.discordapp.com/attachments/1033116354619899988/1587738826556579952/equis_de.mp4?ex=6b375a03&is=6b360883&hm=cf28d6a294dd951fc0f2f5b757a5c0fed69f97f64597db5ec3ba005f6223daa7&",
+          "percent": "58-100",
           "hz": 240
         }
       ],
@@ -16775,10 +16775,10 @@
       ],
       "records": [
         {
-          "user": "none",
+          "user": "fusion425",
           "link": "",
-          "percent": 0,
-          "hz": 0
+          "percent": 29,
+          "hz": 240
         }
       ],
       "run": [
