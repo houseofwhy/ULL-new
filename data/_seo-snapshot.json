@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T07:56:29.760Z",
+  "fetchedAt": "2027-01-02T15:33:26.821Z",
   "source": "https://d1-wrkr.ullteam.workers.dev",
   "levels": [
     {
@@ -1491,6 +1491,12 @@
           "link": "https://youtu.be/yeXvqpn_K2o?si=b87cATHUowG8bNfv",
           "percent": "63-100",
           "hz": 0
+        },
+        {
+          "user": "mariner",
+          "link": "https://www.youtube.com/watch?v=oABoad2fGFc",
+          "percent": "30-66",
+          "hz": 240
         }
       ],
       "isVerified": false,
@@ -7689,7 +7695,7 @@
       "name": "CONVERGENCE",
       "author": "Vantevia",
       "creators": [],
-      "verifier": "Laban",
+      "verifier": "Syrcx",
       "verification": "",
       "showcase": "https://www.youtube.com/watch?v=5aeeEsnf788",
       "thumbnail": "https://i.ytimg.com/vi/DourxnvdU5E/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLB6L4LMGEm2ibiM6ySPAgQk6EOdqg",
@@ -7699,7 +7705,7 @@
       "length": 83,
       "percentToQualify": 1,
       "percentFinished": 100,
-      "lastUpd": "24.09.2026",
+      "lastUpd": "30.12.2026",
       "tags": [
         "Long",
         "Public",
@@ -27319,12 +27325,6 @@
       "role": "mod",
       "link": "https://www.youtube.com/@terralithgd",
       "sort_order": 5
-    },
-    {
-      "name": "Vantevia",
-      "role": "mod",
-      "link": "https://www.youtube.com/@vantev1a",
-      "sort_order": 6
     },
     {
       "name": "TheCatAstronaut",
